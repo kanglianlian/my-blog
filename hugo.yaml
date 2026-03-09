@@ -1,0 +1,17 @@
+baseURL: "https://blog.timi.qzz.io/"
+title: "Jay's Photo Blog"
+theme: ["PaperMod"]
+
+menu:
+  main:
+    - name: "首页"
+      url: "/"
+      weight: 10
+    - name: "文章"
+      url: "/posts/"
+      weight: 20
+
+params:
+  homeInfoParams:
+    Title: "Hi, 我是 Jay 👋"
+    Content: "从程序员转型的摄影师 | 正在记录光影故事"
