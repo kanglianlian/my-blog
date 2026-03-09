@@ -1,17 +1,23 @@
 baseURL: "https://blog.timi.qzz.io/"
-title: "Jay's Photo Blog"
-theme: ["PaperMod"]
+title: "Jay's Vision"     # 改成你的个人站名
+theme: PaperMod
 
 menu:
   main:
     - name: "首页"
       url: "/"
       weight: 10
-    - name: "文章"
+    - name: "摄影日志"      # 这里就是你的文章目录
       url: "/posts/"
       weight: 20
+    - name: "关于"
+      url: "/about/"
+      weight: 30
 
 params:
   homeInfoParams:
     Title: "Hi, 我是 Jay 👋"
-    Content: "从程序员转型的摄影师 | 正在记录光影故事"
+    Content: "从程序员转型的摄影师 | 捕捉光影与城市故事"
+
+  ShowToc: true          # 文章自动显示目录
+  TocOpen: true          # 默认展开目录
